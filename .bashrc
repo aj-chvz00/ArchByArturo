@@ -156,6 +156,7 @@ source "$OSH"/oh-my-bash.sh
 # alias bashconfig="mate ~/.bashrc"
 # alias ohmybash="mate ~/.oh-my-bash"
 alias ls="lsd"
-alias background="background.sh"
 alias pipes="pipes.sh"
+alias background="background.sh"
+
 export PATH="$PATH:/home/Ragnar/.local/bin"
